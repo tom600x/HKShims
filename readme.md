@@ -49,9 +49,9 @@ The script currently contains filename/thickness mismatches. The `-D shim_thickn
 | Output file | Thickness with the current model defaults |
 | --- | --- |
 | `shim_22x22x2.0.stl` | 2.0 mm (model default; no override) |
-| `shim_22x22x1.7.stl` | 1.6 mm |
-| `shim_22x22x1.9.stl` | 1.8 mm |
-| `shim_22x22x2.1.stl` | 2.0 mm |
+| `shim_22x22x1.6.stl` | 1.6 mm |
+| `shim_22x22x1.8.stl` | 1.8 mm |
+| `shim_22x22x2.0.stl` | 2.0 mm |
 | `shim_22x22x2.2.stl` | 2.2 mm |
 
 Align the filenames and override values before relying on the names to identify printed parts. All presets inherit length, width, and other options from `shim.scad`.
